@@ -1,0 +1,14 @@
+E:\Uni\LR\Multythreading1\Multythreading1\bin\Debug\net8.0\Multythreading1.exe
+E:\Uni\LR\Multythreading1\Multythreading1\bin\Debug\net8.0\Multythreading1.deps.json
+E:\Uni\LR\Multythreading1\Multythreading1\bin\Debug\net8.0\Multythreading1.runtimeconfig.json
+E:\Uni\LR\Multythreading1\Multythreading1\bin\Debug\net8.0\Multythreading1.dll
+E:\Uni\LR\Multythreading1\Multythreading1\bin\Debug\net8.0\Multythreading1.pdb
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.GeneratedMSBuildEditorConfig.editorconfig
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.AssemblyInfoInputs.cache
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.AssemblyInfo.cs
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.csproj.CoreCompileInputs.cache
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.dll
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\refint\Multythreading1.dll
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.pdb
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\Multythreading1.genruntimeconfig.cache
+E:\Uni\LR\Multythreading1\Multythreading1\obj\Debug\net8.0\ref\Multythreading1.dll
